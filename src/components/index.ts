@@ -1,0 +1,9 @@
+export { default as Header } from "./Header";
+export { default as Footer } from "./Footer";
+export { default as Hero } from "./Hero";
+export { default as Features } from "./Features";
+export { default as CtaDemo } from "./CtaDemo";
+export { default as PlatformIntelligence } from "./PlatformIntelligence";
+export { default as Comparison } from "./Comparison";
+export { default as Integrations } from "./Integrations";
+export { default as FinalCta } from "./FinalCta";
