@@ -35,13 +35,13 @@ const capabilities = [
 
 export default function PlatformIntelligence() {
   return (
-    <section className="bg-neutral-50 py-20 sm:py-28">
+    <section className="bg-neutral-950 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
+        <div className="mx-auto max-w-3xl text-center">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             AI-native Operations
           </h2>
-          <p className="mt-4 text-lg text-neutral-600">
+          <p className="mt-4 text-lg text-neutral-200">
             Work with a co-pilot you can trust to analyse your data, identify issues and
             schedule call-outs
           </p>
@@ -50,17 +50,17 @@ export default function PlatformIntelligence() {
           {capabilities.map((item) => (
             <div
               key={item.title}
-              className="rounded-xl border border-neutral-200 bg-white p-6"
+              className="rounded-2xl border border-neutral-800 bg-neutral-900/80 p-6"
             >
-              <h3 className="font-semibold text-neutral-900">{item.title}</h3>
-              <p className="mt-2 text-sm text-neutral-600">{item.description}</p>
+              <h3 className="font-semibold text-white">{item.title}</h3>
+              <p className="mt-2 text-sm text-neutral-300">{item.description}</p>
             </div>
           ))}
         </div>
         <p className="mt-10 text-center">
           <Link
             href="#"
-            className="inline-flex items-center text-base font-medium text-emerald-600 hover:text-emerald-700"
+            className="inline-flex items-center text-base font-medium text-emerald-400 hover:text-emerald-300"
           >
             Explore MetrisAI
             <span className="ml-1">→</span>

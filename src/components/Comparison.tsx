@@ -31,13 +31,13 @@ const comparisons = [
 
 export default function Comparison() {
   return (
-    <section className="bg-white py-20 sm:py-28">
+    <section className="bg-neutral-950 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
+        <div className="mx-auto max-w-3xl text-center">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Why teams switch to Metris
           </h2>
-          <p className="mt-4 text-lg text-neutral-600">
+          <p className="mt-4 text-lg text-neutral-200">
             Metris replaces multiple duct-taped systems with one integrated platform
             built for modern renewable operators.
           </p>
@@ -46,35 +46,35 @@ export default function Comparison() {
           {comparisons.map((comp) => (
             <div
               key={comp.competitor}
-              className="grid gap-8 rounded-2xl border border-neutral-200 bg-neutral-50 p-8 sm:grid-cols-2 lg:p-10"
+              className="grid gap-8 rounded-2xl border border-neutral-800 bg-neutral-900/80 p-8 sm:grid-cols-2 lg:p-10"
             >
               <div>
-                <h3 className="text-lg font-semibold text-neutral-900">
+                <h3 className="text-lg font-semibold text-neutral-100">
                   {comp.competitor}
                 </h3>
                 <ul className="mt-4 space-y-2">
                   {comp.pain.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-2 text-sm text-neutral-600"
+                      className="flex items-start gap-2 text-sm text-neutral-300"
                     >
-                      <span className="text-red-500">×</span>
+                      <span className="text-red-400">×</span>
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
               <div>
-                <h3 className="text-lg font-semibold text-emerald-700">
+                <h3 className="text-lg font-semibold text-emerald-400">
                   {comp.withMetris}
                 </h3>
                 <ul className="mt-4 space-y-2">
                   {comp.benefits.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-2 text-sm text-neutral-700"
+                      className="flex items-start gap-2 text-sm text-neutral-100"
                     >
-                      <span className="text-emerald-500">✓</span>
+                      <span className="text-emerald-400">✓</span>
                       {item}
                     </li>
                   ))}
