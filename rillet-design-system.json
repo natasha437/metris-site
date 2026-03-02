@@ -1,0 +1,322 @@
+{
+  "designSystem": {
+    "meta": {
+      "name": "Rillet / SaaS Finance Platform Design System",
+      "style": "Modern B2B SaaS — clean, structured, trustworthy, minimal chrome",
+      "tone": "Professional-minimal with purposeful accents; approachable yet enterprise-grade",
+      "keywords": ["clarity", "structure", "trustworthy", "data-dense", "lightweight"]
+    },
+
+    "colorPalette": {
+      "background": {
+        "page": "#FFFFFF",
+        "sectionAlternate": "#F7F7F8",
+        "cardSurface": "#FFFFFF",
+        "cardBorder": "#E8E8EC",
+        "darkSection": "#1E1B4B",
+        "darkSectionText": "#FFFFFF"
+      },
+      "brand": {
+        "primary": "#6C5CE7",
+        "primaryLight": "#EDE9FD",
+        "primaryGradientStart": "#7C6FF7",
+        "primaryGradientEnd": "#5A4FCF",
+        "accentPurpleGlow": "rgba(108, 92, 231, 0.15)"
+      },
+      "text": {
+        "heading": "#0D0D0D",
+        "body": "#4A4A5A",
+        "muted": "#9393A5",
+        "onDark": "#FFFFFF",
+        "onDarkMuted": "rgba(255,255,255,0.65)"
+      },
+      "ui": {
+        "success": "#22C55E",
+        "successLight": "#DCFCE7",
+        "warning": "#F59E0B",
+        "neutral100": "#F4F4F6",
+        "neutral200": "#E8E8EC",
+        "neutral300": "#D1D1DB",
+        "neutral600": "#6B6B80",
+        "neutral900": "#0D0D0D"
+      },
+      "dataViz": {
+        "bar1": "#C4B5FD",
+        "bar2": "#818CF8",
+        "bar3": "#6C5CE7",
+        "positiveChange": "#22C55E",
+        "negativeChange": "#EF4444"
+      }
+    },
+
+    "typography": {
+      "fontFamilies": {
+        "display": "Inter, system-ui, sans-serif",
+        "body": "Inter, system-ui, sans-serif",
+        "mono": "JetBrains Mono, Fira Code, monospace",
+        "note": "System primarily uses a clean geometric sans-serif (Inter-like). No decorative or serif fonts."
+      },
+      "scale": {
+        "heroHeading": { "size": "48–56px", "weight": 700, "lineHeight": 1.1, "tracking": "-0.02em" },
+        "sectionHeading": { "size": "32–40px", "weight": 700, "lineHeight": 1.15, "tracking": "-0.015em" },
+        "cardHeading": { "size": "18–22px", "weight": 600, "lineHeight": 1.3, "tracking": "-0.01em" },
+        "bodyLarge": { "size": "16–18px", "weight": 400, "lineHeight": 1.6, "tracking": "0" },
+        "body": { "size": "14–15px", "weight": 400, "lineHeight": 1.55, "tracking": "0" },
+        "caption": { "size": "12–13px", "weight": 400, "lineHeight": 1.5, "tracking": "0.01em" },
+        "label": { "size": "11–12px", "weight": 500, "lineHeight": 1.4, "tracking": "0.04em", "transform": "none" },
+        "uiSmall": { "size": "11px", "weight": 500, "lineHeight": 1.4 }
+      },
+      "headingColor": "#0D0D0D",
+      "bodyColor": "#4A4A5A",
+      "mutedColor": "#9393A5"
+    },
+
+    "spacing": {
+      "baseUnit": 4,
+      "scale": [0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128],
+      "sectionVerticalPadding": "80–96px",
+      "cardPadding": "24–32px",
+      "componentGap": "16–24px",
+      "gridGap": "16–20px"
+    },
+
+    "layout": {
+      "maxContentWidth": "1100–1200px",
+      "pageHorizontalPadding": "24–48px",
+      "gridSystem": {
+        "columns": 12,
+        "gutterWidth": "16–20px",
+        "breakpoints": {
+          "mobile": "< 768px",
+          "tablet": "768–1024px",
+          "desktop": "> 1024px"
+        }
+      },
+      "sectionPatterns": [
+        "full-width text header (centered) → bento grid below",
+        "two-column: text left + UI mockup right",
+        "two-column: UI mockup left + icon/description right",
+        "full-width bento grid (2×4 or 2×2 cards)",
+        "dark CTA banner (full-width, dark background, centered text + button)"
+      ],
+      "bentoGrid": {
+        "description": "Core layout pattern: irregular grid of feature cards, each containing a heading, short descriptor, and a product UI screenshot or icon graphic",
+        "cardMinHeight": "240–320px",
+        "cardSpan": "some cards span 1 col, some span 2 for visual hierarchy",
+        "preferredColumns": 4
+      }
+    },
+
+    "components": {
+      "card": {
+        "background": "#FFFFFF",
+        "border": "1px solid #E8E8EC",
+        "borderRadius": "16px",
+        "boxShadow": "0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04)",
+        "hoverShadow": "0 4px 24px rgba(0,0,0,0.10)",
+        "padding": "24–32px",
+        "overflow": "hidden",
+        "structure": "heading → subtitle → UI screenshot/illustration (bottom-aligned or full-bleed within card)"
+      },
+      "featureCard": {
+        "arrowIndicator": "top-right corner arrow (→), subtle color #9393A5",
+        "headingSize": "18–22px, weight 600",
+        "subtitleSize": "14px, color #6B6B80",
+        "illustrationPosition": "bottom of card, often slightly overflowing or clipped",
+        "illustrationStyle": "product UI screenshot scaled down, lightly cropped"
+      },
+      "button": {
+        "primary": {
+          "background": "#6C5CE7",
+          "text": "#FFFFFF",
+          "borderRadius": "8px",
+          "padding": "10px 20px",
+          "fontSize": "14px",
+          "fontWeight": 500,
+          "hover": { "background": "#5A4FCF" }
+        },
+        "secondary": {
+          "background": "transparent",
+          "border": "1px solid #E8E8EC",
+          "text": "#0D0D0D",
+          "borderRadius": "8px",
+          "padding": "10px 20px",
+          "fontSize": "14px",
+          "fontWeight": 500
+        },
+        "ghost": {
+          "background": "transparent",
+          "text": "#6C5CE7",
+          "borderRadius": "8px",
+          "padding": "8px 16px",
+          "fontSize": "14px",
+          "fontWeight": 500,
+          "iconArrow": true
+        },
+        "ctaOnDark": {
+          "background": "#FFFFFF",
+          "text": "#0D0D0D",
+          "borderRadius": "8px",
+          "padding": "10px 24px",
+          "fontSize": "14px",
+          "fontWeight": 500
+        }
+      },
+      "badge": {
+        "borderRadius": "9999px",
+        "padding": "4px 10px",
+        "fontSize": "12px",
+        "fontWeight": 500,
+        "variants": {
+          "default": { "background": "#F4F4F6", "text": "#4A4A5A" },
+          "brand": { "background": "#EDE9FD", "text": "#6C5CE7" },
+          "success": { "background": "#DCFCE7", "text": "#15803D" }
+        }
+      },
+      "aiChatBubble": {
+        "userBubble": { "background": "#EDE9FD", "text": "#0D0D0D", "borderRadius": "12px 12px 4px 12px", "padding": "8px 14px" },
+        "aiBubble": { "background": "#F4F4F6", "text": "#0D0D0D", "borderRadius": "12px 12px 12px 4px", "padding": "8px 14px" },
+        "inputBar": { "background": "#FFFFFF", "border": "1px solid #E8E8EC", "borderRadius": "12px" }
+      },
+      "agentSelector": {
+        "style": "card grid with icon + name + description",
+        "selectedState": { "border": "2px solid #6C5CE7", "background": "#FAFAFA" },
+        "iconBackground": "#EDE9FD",
+        "iconColor": "#6C5CE7",
+        "borderRadius": "12px"
+      },
+      "dataTable": {
+        "headerBackground": "#F7F7F8",
+        "rowBorder": "1px solid #F0F0F4",
+        "rowHover": "#FAFAFA",
+        "fontSize": "13px",
+        "paddingCell": "10px 16px"
+      },
+      "iconOrb": {
+        "description": "Circular glowing orb used as AI/brand symbol",
+        "size": "96–120px",
+        "background": "radial-gradient(circle, #8B7CF8 0%, #6C5CE7 60%, #4A3DB8 100%)",
+        "boxShadow": "0 0 40px rgba(108, 92, 231, 0.4), 0 0 80px rgba(108, 92, 231, 0.2)",
+        "iconInside": "snowflake / asterisk symbol, white, ~48px"
+      },
+      "integrationRing": {
+        "description": "Circular arrangement of integration logos orbiting a central brand mark",
+        "centerSize": "64px",
+        "orbitRadius": "120px",
+        "logoSize": "32–40px",
+        "logoBackground": "#FFFFFF",
+        "logoBorderRadius": "8px",
+        "logoBorder": "1px solid #E8E8EC"
+      },
+      "sectionHeader": {
+        "alignment": "center",
+        "maxWidth": "640px",
+        "margin": "0 auto 48px",
+        "headingColor": "#0D0D0D",
+        "subtitleColor": "#6B6B80",
+        "subtitleMaxWidth": "480px"
+      },
+      "darkCTABanner": {
+        "background": "#1E1B4B",
+        "borderRadius": "20px",
+        "padding": "64px 48px",
+        "headingColor": "#FFFFFF",
+        "subtitleColor": "rgba(255,255,255,0.65)",
+        "alignment": "split: text left, button right OR centered",
+        "margin": "0 24px 80px"
+      }
+    },
+
+    "iconography": {
+      "style": "Outlined stroke icons, 1.5px stroke weight",
+      "size": "16–20px inline, 24px standalone",
+      "color": "inherits text color or brand primary",
+      "library": "Lucide / Heroicons style",
+      "arrowIndicator": "→ or ↗ for card navigation, small, muted"
+    },
+
+    "imagery": {
+      "productScreenshots": {
+        "style": "Real UI mockups at reduced scale, shown inside cards",
+        "treatment": "No drop shadow needed — card provides container; slight bottom-clip acceptable",
+        "scale": "60–80% of card width, left or bottom aligned"
+      },
+      "illustrations": "None — product UI screenshots serve as illustration",
+      "photography": "None used"
+    },
+
+    "motion": {
+      "philosophy": "Restrained — no gratuitous animation; subtle hover states only",
+      "cardHover": { "transform": "translateY(-2px)", "transition": "120ms ease", "shadowIncrease": true },
+      "buttonHover": { "backgroundDarken": "10%", "transition": "100ms ease" },
+      "linkArrowHover": { "transform": "translateX(3px)", "transition": "120ms ease" }
+    },
+
+    "borders": {
+      "default": "1px solid #E8E8EC",
+      "subtle": "1px solid #F0F0F4",
+      "focus": "2px solid #6C5CE7",
+      "radiusScale": {
+        "sm": "6px",
+        "md": "10px",
+        "lg": "16px",
+        "xl": "20px",
+        "pill": "9999px"
+      }
+    },
+
+    "shadows": {
+      "cardResting": "0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04)",
+      "cardHover": "0 4px 24px rgba(0,0,0,0.10)",
+      "dropdown": "0 8px 32px rgba(0,0,0,0.12)",
+      "modal": "0 16px 64px rgba(0,0,0,0.18)"
+    },
+
+    "pageStructurePatterns": [
+      {
+        "id": "hero",
+        "description": "Centered heading + subtitle, no background image, page background white"
+      },
+      {
+        "id": "feature-two-col",
+        "description": "Left: heading, paragraph, optional CTA. Right: product UI screenshot or icon graphic. 50/50 or 55/45 split."
+      },
+      {
+        "id": "bento-grid",
+        "description": "2-row grid of feature cards. Top row may have 3–4 equal columns. Cards contain heading + subtitle + screenshot."
+      },
+      {
+        "id": "full-bleed-dark-cta",
+        "description": "Dark navy/purple full-width or nearly full-width banner. Centered or split layout. Single CTA button."
+      },
+      {
+        "id": "agent-picker",
+        "description": "Horizontal card row showing AI agent options with icons; selected state uses brand border."
+      }
+    ],
+
+    "designPrinciples": [
+      "Whitespace is structural — generous padding creates breathing room and trust",
+      "Typography hierarchy is the primary visual organizer; color is secondary",
+      "UI screenshots are the illustration system — no bespoke illustration needed",
+      "Brand color (purple) used sparingly: icons, active states, primary CTA only",
+      "Cards are the atomic layout unit — everything lives in a card or section",
+      "Dark sections reserved for high-value CTAs only, creating contrast and emphasis",
+      "Data density is embraced inside UI mockup cards, but outer chrome stays minimal",
+      "No gradients on page background — only within icon orbs and brand elements",
+      "Arrow icons (→) signal navigability on cards without disrupting visual flow",
+      "Consistency over cleverness — components repeat predictably across pages"
+    ],
+
+    "doNot": [
+      "Do not use decorative illustration or custom artwork",
+      "Do not use gradients as page or section backgrounds",
+      "Do not use more than one brand accent color",
+      "Do not add shadows to inner product screenshots — the card handles depth",
+      "Do not use centered layout for every section — alternate alignment for rhythm",
+      "Do not use bold color backgrounds for feature cards — keep them white/neutral",
+      "Do not use animations that distract from content",
+      "Do not use more than 2 font weights in any single component"
+    ]
+  }
+}
