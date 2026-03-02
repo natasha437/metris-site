@@ -17,7 +17,7 @@ export default function CtaDemo() {
           </p>
           <Link
             href="https://calendly.com/natashaljones-book/"
-            className="mt-8 inline-block rounded-full bg-emerald-500 px-6 py-3 text-base font-medium text-white hover:bg-emerald-400"
+            className="mt-8 inline-block rounded-[8px] bg-emerald-500 px-6 py-3 text-base font-medium text-white hover:bg-emerald-400"
           >
             Book A Call
           </Link>

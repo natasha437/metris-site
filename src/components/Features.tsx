@@ -71,7 +71,7 @@ export default function Features() {
               href={feature.href}
               className="group flex flex-col overflow-hidden rounded-xl border border-neutral-200 bg-white transition-shadow hover:shadow-md"
             >
-              <div className="relative h-32 w-full overflow-hidden">
+              <div className="relative h-40 w-full overflow-hidden">
                 <Image
                   src={feature.image}
                   alt={feature.title}

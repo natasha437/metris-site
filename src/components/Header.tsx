@@ -137,20 +137,7 @@ export default function Header() {
             onClose={() => setResourcesOpen(false)}
           />
         </nav>
-        <div className="flex items-center gap-4">
-          <Link
-            href="#"
-            className="text-sm font-medium text-neutral-700 hover:text-neutral-900"
-          >
-            Log in
-          </Link>
-          <Link
-            href="#demo"
-            className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700"
-          >
-            See it in action
-          </Link>
-        </div>
+        <div className="flex items-center gap-4" />
       </div>
     </header>
   );

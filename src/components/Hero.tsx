@@ -28,7 +28,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <Link
               href="https://calendly.com/natashaljones-book/"
-              className="rounded-full bg-emerald-500 px-6 py-3 text-base font-medium text-white hover:bg-emerald-400"
+              className="rounded-[8px] bg-emerald-500 px-6 py-3 text-base font-medium text-white hover:bg-emerald-400"
             >
               Book a Call
             </Link>

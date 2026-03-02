@@ -17,13 +17,13 @@ export default function FinalCta() {
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <Link
               href="https://calendly.com/natashaljones-book/"
-              className="rounded-full bg-emerald-500 px-6 py-3 text-base font-medium text-white hover:bg-emerald-400"
+              className="rounded-[8px] bg-emerald-500 px-6 py-3 text-base font-medium text-white hover:bg-emerald-400"
             >
               Book a Call
             </Link>
             <Link
               href="#"
-              className="rounded-full border border-neutral-500 px-6 py-3 text-base font-medium text-white hover:bg-neutral-800"
+              className="rounded-[8px] border border-neutral-500 px-6 py-3 text-base font-medium text-white hover:bg-neutral-800"
             >
               See it in action
             </Link>

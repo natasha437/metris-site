@@ -46,7 +46,7 @@ export default function Comparison() {
           {comparisons.map((comp) => (
             <div
               key={comp.competitor}
-              className="grid gap-8 rounded-2xl border border-neutral-800 bg-neutral-900/80 p-8 sm:grid-cols-2 lg:p-10"
+              className="group grid gap-8 rounded-2xl border border-emerald-500 bg-neutral-900/80 p-8 sm:grid-cols-2 lg:p-10"
             >
               <div>
                 <h3 className="text-lg font-semibold text-neutral-100">
@@ -64,17 +64,17 @@ export default function Comparison() {
                   ))}
                 </ul>
               </div>
-              <div>
-                <h3 className="text-lg font-semibold text-emerald-400">
+              <div className="hidden opacity-0 transition-all duration-200 group-hover:block group-hover:opacity-100 group-hover:bg-emerald-500 group-hover:text-white rounded-2xl p-6">
+                <h3 className="text-lg font-semibold">
                   {comp.withMetris}
                 </h3>
                 <ul className="mt-4 space-y-2">
                   {comp.benefits.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-2 text-sm text-neutral-100"
+                      className="flex items-start gap-2 text-sm"
                     >
-                      <span className="text-emerald-400">✓</span>
+                      <span className="text-white">✓</span>
                       {item}
                     </li>
                   ))}

@@ -50,7 +50,7 @@ export default function PlatformIntelligence() {
           {capabilities.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-neutral-800 bg-neutral-900/80 p-6"
+              className="rounded-2xl border border-emerald-500 bg-neutral-900/80 p-6"
             >
               <h3 className="font-semibold text-white">{item.title}</h3>
               <p className="mt-2 text-sm text-neutral-300">{item.description}</p>

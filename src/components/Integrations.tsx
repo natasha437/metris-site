@@ -56,9 +56,9 @@ function LogoCell({ name }: { name: string }) {
       <Image
         src={src}
         alt={name}
-        width={180}
-        height={180}
-        className="max-h-[160px] max-w-[160px] object-contain"
+        width={50}
+        height={50}
+        className="h-[50px] w-[50px] object-contain"
         onError={() => setImgFailed(true)}
       />
     </div>
