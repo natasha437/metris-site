@@ -45,20 +45,20 @@ function LogoCell({ name }: { name: string }) {
 
   if (imgFailed) {
     return (
-      <div className="flex h-14 min-w-[120px] items-center justify-center rounded-lg border border-neutral-200 bg-white px-6 text-sm font-medium text-neutral-600">
+      <div className="flex h-[200px] w-[200px] items-center justify-center rounded-lg border border-neutral-200 bg-white px-4 text-sm font-medium text-neutral-600">
         {name}
       </div>
     );
   }
 
   return (
-    <div className="relative flex h-14 min-w-[120px] items-center justify-center rounded-lg border border-neutral-200 bg-white px-6">
+    <div className="relative flex h-[200px] w-[200px] items-center justify-center rounded-lg border border-neutral-200 bg-white px-4">
       <Image
         src={src}
         alt={name}
-        width={100}
-        height={40}
-        className="object-contain"
+        width={180}
+        height={180}
+        className="max-h-[160px] max-w-[160px] object-contain"
         onError={() => setImgFailed(true)}
       />
     </div>

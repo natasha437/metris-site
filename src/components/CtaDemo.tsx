@@ -5,7 +5,7 @@ export default function CtaDemo() {
     <section className="bg-white py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div
-          className="mx-auto max-w-2xl rounded-2xl bg-neutral-900 px-6 py-16 text-center sm:px-12 sm:py-20"
+          className="mx-auto max-w-5xl rounded-2xl bg-neutral-900 px-6 py-16 text-center sm:px-16 sm:py-20"
           id="demo"
         >
           <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
