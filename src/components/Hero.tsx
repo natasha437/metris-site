@@ -1,15 +1,22 @@
+import Image from "next/image";
 import Link from "next/link";
-import { HeroImage } from "./HeroImage";
 
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-neutral-950 text-white">
-      <div className="absolute inset-0">
-        <HeroImage />
+      <div className="absolute inset-0 -z-10">
+        <Image
+          src="/hero-background.png"
+          alt="Metris workspace"
+          fill
+          className="object-cover"
+          sizes="100vw"
+          priority
+        />
         <div className="absolute inset-0 bg-gradient-to-br from-neutral-950/90 via-neutral-950/70 to-neutral-900/40" />
       </div>
 
-      <div className="relative mx-auto flex max-w-7xl items-center px-4 py-20 sm:px-6 sm:py-28 lg:px-8 lg:py-32">
+      <div className="relative mx-auto flex min-h-[320px] max-w-7xl items-center px-4 py-20 sm:min-h-[400px] sm:px-6 sm:py-28 lg:min-h-[480px] lg:px-8 lg:py-32">
         <div className="max-w-3xl">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             The Future of Renewables is Here
